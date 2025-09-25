@@ -1,0 +1,13 @@
+\input{myarticlepreamble}
+\input{yliow}
+\renewcommand\TITLE{docker}
+
+\begin{document}
+\topmatter
+
+f18
+\begin{console}
+yum -y docker
+\end{console}
+
+\end{document}

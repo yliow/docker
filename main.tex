@@ -1,0 +1,34 @@
+\input{myarticlepreamble}
+\input{yliow}
+\renewcommand\TITLE{docker}
+
+\begin{document}
+\topmatter
+
+f18
+\begin{console}
+yum -y docker
+\end{console}
+
+\section{Running docker in windows}
+
+Installation:
+\url{https://docs.docker.com/docker-for-windows/install/}
+
+
+Run Hyper-V and VMware virtual machines on Windows 10
+\url{https://weblogs.asp.net/dixin/run-hyper-v-and-vmware-virtual-machines-on-windows-10}
+
+After using docker, run the following as admin in win10's cmd shell:
+\begin{console}
+bcdedit /set hypervisorlaunchtype off
+\end{console}
+Restart.
+
+To run docker again, do this in the cmd shell:
+\begin{console}
+bcdedit /set hypervisorlaunchtype auto
+\end{console}
+Restart.
+
+\end{document}
